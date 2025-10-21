@@ -1,0 +1,89 @@
+[
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "GetHajok",
+    "RelativePath": "api/Hajo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "AddHajo",
+    "RelativePath": "api/Hajo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hajo",
+        "Type": "VitorlasWebAPI.Models.Hajo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "GetBerletiDijPerUtas",
+    "RelativePath": "api/Hajo/B\u00E9rletid\u00EDj utasonk\u00E9nt",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "GetHajonkentiBevetelek",
+    "RelativePath": "api/Hajo/Haj\u00F3nk\u00E9nti bev\u00E9telek",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "GetHaromNappnalHosszabb",
+    "RelativePath": "api/Hajo/H\u00E1rom napn\u00E1l hosszabb b\u00E9rl\u00E9sek",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.HajoController",
+    "Method": "GetKalozHajok",
+    "RelativePath": "api/Hajo/Kal\u00F3zhaj\u00F3k",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "VitorlasWebAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[VitorlasWebAPI.WeatherForecast, VitorlasWebAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

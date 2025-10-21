@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "secrets1": {
+      "restored": true,
+      "restoreTime": "2025-10-21T06:40:10.6914338Z"
+    },
+    "sqlite1": {
+      "restored": true,
+      "restoreTime": "2025-10-21T06:40:10.9104893Z"
+    }
+  },
+  "parameters": {}
+}

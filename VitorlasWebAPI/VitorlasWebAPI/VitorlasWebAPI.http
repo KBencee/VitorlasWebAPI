@@ -1,0 +1,6 @@
+@VitorlasWebAPI_HostAddress = http://localhost:5127
+
+GET {{VitorlasWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

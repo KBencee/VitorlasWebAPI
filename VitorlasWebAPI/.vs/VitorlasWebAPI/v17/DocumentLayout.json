@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\controllers\\hajocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\controllers\\hajocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\models\\tura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\models\\tura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\models\\hajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\models\\hajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\data\\hajodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\data\\hajodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|c:\\users\\kiss.bence\\documents\\backend\\vitorlas\\vitorlaswebapi\\vitorlaswebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{554C8126-F3AF-49E3-A430-34804A2CA499}|VitorlasWebAPI\\VitorlasWebAPI.csproj|solutionrelative:vitorlaswebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HajoController.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Controllers\\HajoController.cs",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\Controllers\\HajoController.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Controllers\\HajoController.cs",
+              "RelativeToolTip": "VitorlasWebAPI\\Controllers\\HajoController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:42:33.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Program.cs",
+              "RelativeToolTip": "VitorlasWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:36:46.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\appsettings.json",
+              "RelativeToolTip": "VitorlasWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T06:35:20.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HajoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Data\\HajoDbContext.cs",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\Data\\HajoDbContext.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Data\\HajoDbContext.cs",
+              "RelativeToolTip": "VitorlasWebAPI\\Data\\HajoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:33:28.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tura.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Models\\Tura.cs",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\Models\\Tura.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Models\\Tura.cs",
+              "RelativeToolTip": "VitorlasWebAPI\\Models\\Tura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:28:42.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hajo.cs",
+              "DocumentMoniker": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Models\\Hajo.cs",
+              "RelativeDocumentMoniker": "VitorlasWebAPI\\Models\\Hajo.cs",
+              "ToolTip": "C:\\Users\\kiss.bence\\Documents\\backend\\Vitorlas\\VitorlasWebAPI\\VitorlasWebAPI\\Models\\Hajo.cs",
+              "RelativeToolTip": "VitorlasWebAPI\\Models\\Hajo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T06:20:14.38Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
